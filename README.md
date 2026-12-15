@@ -1,5 +1,11 @@
 # moveit_pro_sam2
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> The `moveit_pro_sam2` package now lives in [`src/moveit_pro_sam2`](https://github.com/PickNikRobotics/moveit_pro_example_ws/tree/main/src/moveit_pro_sam2) of [moveit_pro_example_ws](https://github.com/PickNikRobotics/moveit_pro_example_ws).
+> Open issues and pull requests in that repository.
+> Replace any submodule of this repository with the package from moveit_pro_example_ws.
+
 ROS package containing SAM2.1 ONNX models for image segmentation.
 
 ## Usage
